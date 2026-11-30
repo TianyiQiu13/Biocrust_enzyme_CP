@@ -1,0 +1,9 @@
+,Stage,Quantity,Imbalance,Diversity,Lifestyle,Pcycling,Cfixation,Cdegradation
+Stage,0,0,0,0,0,0,0,0
+Quantity,1,0,0,0,0,0,0,0
+Imbalance,1,1,0,0,0,0,0,0
+Diversity,1,1,1,0,0,0,0,0
+Lifestyle,1,1,1,1,0,0,0,0
+Pcycling,0,1,1,0,1,0,0,0
+Cfixation,0,0,0,1,1,1,0,0
+Cdegradation,0,0,0,1,1,1,1,0

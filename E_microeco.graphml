@@ -1,0 +1,815 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns
+         http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+<!-- Created by igraph -->
+  <key id="v_name" for="node" attr.name="name" attr.type="string"/>
+  <key id="v_taxa" for="node" attr.name="taxa" attr.type="string"/>
+  <key id="v_Phylum" for="node" attr.name="Phylum" attr.type="string"/>
+  <key id="v_RelativeAbundance" for="node" attr.name="RelativeAbundance" attr.type="double"/>
+  <key id="e_weight" for="edge" attr.name="weight" attr.type="double"/>
+  <key id="e_label" for="edge" attr.name="label" attr.type="string"/>
+  <graph id="G" edgedefault="undirected">
+    <node id="n0">
+      <data key="v_name">OTU_1</data>
+      <data key="v_taxa">OTU_1</data>
+      <data key="v_Phylum">Phragmoplastophyta</data>
+      <data key="v_RelativeAbundance">31.9577835796541</data>
+    </node>
+    <node id="n1">
+      <data key="v_name">OTU_2</data>
+      <data key="v_taxa">OTU_2</data>
+      <data key="v_Phylum">Phragmoplastophyta</data>
+      <data key="v_RelativeAbundance">28.5043258759982</data>
+    </node>
+    <node id="n2">
+      <data key="v_name">OTU_3</data>
+      <data key="v_taxa">OTU_3</data>
+      <data key="v_Phylum">Phragmoplastophyta</data>
+      <data key="v_RelativeAbundance">10.5015718348508</data>
+    </node>
+    <node id="n3">
+      <data key="v_name">OTU_4</data>
+      <data key="v_taxa">OTU_4</data>
+      <data key="v_Phylum">Phragmoplastophyta</data>
+      <data key="v_RelativeAbundance">3.76824094363374</data>
+    </node>
+    <node id="n4">
+      <data key="v_name">OTU_5</data>
+      <data key="v_taxa">OTU_5</data>
+      <data key="v_Phylum">Ascomycota</data>
+      <data key="v_RelativeAbundance">2.97224978853493</data>
+    </node>
+    <node id="n5">
+      <data key="v_name">OTU_6</data>
+      <data key="v_taxa">OTU_6</data>
+      <data key="v_Phylum">Basidiomycota</data>
+      <data key="v_RelativeAbundance">1.8310876963961</data>
+    </node>
+    <node id="n6">
+      <data key="v_name">OTU_7</data>
+      <data key="v_taxa">OTU_7</data>
+      <data key="v_Phylum">Ascomycota</data>
+      <data key="v_RelativeAbundance">1.50406612362881</data>
+    </node>
+    <node id="n7">
+      <data key="v_name">OTU_8</data>
+      <data key="v_taxa">OTU_8</data>
+      <data key="v_Phylum">Annelida</data>
+      <data key="v_RelativeAbundance">1.51996763085858</data>
+    </node>
+    <node id="n8">
+      <data key="v_name">OTU_9</data>
+      <data key="v_taxa">OTU_9</data>
+      <data key="v_Phylum">Ascomycota</data>
+      <data key="v_RelativeAbundance">1.02102662128771</data>
+    </node>
+    <node id="n9">
+      <data key="v_name">OTU_10</data>
+      <data key="v_taxa">OTU_10</data>
+      <data key="v_Phylum">Ascomycota</data>
+      <data key="v_RelativeAbundance">1.27661629246785</data>
+    </node>
+    <node id="n10">
+      <data key="v_name">OTU_11</data>
+      <data key="v_taxa">OTU_11</data>
+      <data key="v_Phylum">Basidiomycota</data>
+      <data key="v_RelativeAbundance">0.985144162565021</data>
+    </node>
+    <node id="n11">
+      <data key="v_name">OTU_12</data>
+      <data key="v_taxa">OTU_12</data>
+      <data key="v_Phylum">Ascomycota</data>
+      <data key="v_RelativeAbundance">0.673607827204731</data>
+    </node>
+    <node id="n12">
+      <data key="v_name">OTU_13</data>
+      <data key="v_taxa">OTU_13</data>
+      <data key="v_Phylum">Ascomycota</data>
+      <data key="v_RelativeAbundance">0.553971880140932</data>
+    </node>
+    <node id="n13">
+      <data key="v_name">OTU_14</data>
+      <data key="v_taxa">OTU_14</data>
+      <data key="v_Phylum">Basidiomycota</data>
+      <data key="v_RelativeAbundance">0.408443950100904</data>
+    </node>
+    <node id="n14">
+      <data key="v_name">OTU_15</data>
+      <data key="v_taxa">OTU_15</data>
+      <data key="v_Phylum">Ascomycota</data>
+      <data key="v_RelativeAbundance">0.576949974357779</data>
+    </node>
+    <node id="n15">
+      <data key="v_name">OTU_16</data>
+      <data key="v_taxa">OTU_16</data>
+      <data key="v_Phylum">Ascomycota</data>
+      <data key="v_RelativeAbundance">0.408110934242689</data>
+    </node>
+    <node id="n16">
+      <data key="v_name">OTU_17</data>
+      <data key="v_taxa">OTU_17</data>
+      <data key="v_Phylum">Ascomycota</data>
+      <data key="v_RelativeAbundance">0.540984261670541</data>
+    </node>
+    <node id="n17">
+      <data key="v_name">OTU_18</data>
+      <data key="v_taxa">OTU_18</data>
+      <data key="v_Phylum">Ascomycota</data>
+      <data key="v_RelativeAbundance">0.371895459661789</data>
+    </node>
+    <node id="n18">
+      <data key="v_name">OTU_19</data>
+      <data key="v_taxa">OTU_19</data>
+      <data key="v_Phylum">Ascomycota</data>
+      <data key="v_RelativeAbundance">0.377889745109662</data>
+    </node>
+    <node id="n19">
+      <data key="v_name">OTU_20</data>
+      <data key="v_taxa">OTU_20</data>
+      <data key="v_Phylum">Ascomycota</data>
+      <data key="v_RelativeAbundance">0.301296097720173</data>
+    </node>
+    <node id="n20">
+      <data key="v_name">OTU_21</data>
+      <data key="v_taxa">OTU_21</data>
+      <data key="v_Phylum">Basidiomycota</data>
+      <data key="v_RelativeAbundance">0.223786656720593</data>
+    </node>
+    <node id="n21">
+      <data key="v_name">OTU_22</data>
+      <data key="v_taxa">OTU_22</data>
+      <data key="v_Phylum">Ascomycota</data>
+      <data key="v_RelativeAbundance">0.359657126872382</data>
+    </node>
+    <node id="n22">
+      <data key="v_name">OTU_23</data>
+      <data key="v_taxa">OTU_23</data>
+      <data key="v_Phylum">Ascomycota</data>
+      <data key="v_RelativeAbundance">0.274987844921175</data>
+    </node>
+    <node id="n23">
+      <data key="v_name">OTU_24</data>
+      <data key="v_taxa">OTU_24</data>
+      <data key="v_Phylum">Ascomycota</data>
+      <data key="v_RelativeAbundance">0.293636732981225</data>
+    </node>
+    <node id="n24">
+      <data key="v_name">OTU_25</data>
+      <data key="v_taxa">OTU_25</data>
+      <data key="v_Phylum">Trebouxiophyceae</data>
+      <data key="v_RelativeAbundance">0.252342766562544</data>
+    </node>
+    <node id="n25">
+      <data key="v_name">OTU_26</data>
+      <data key="v_taxa">OTU_26</data>
+      <data key="v_Phylum">Ascomycota</data>
+      <data key="v_RelativeAbundance">0.213962688903246</data>
+    </node>
+    <node id="n26">
+      <data key="v_name">OTU_27</data>
+      <data key="v_taxa">OTU_27</data>
+      <data key="v_Phylum">Ochrophyta</data>
+      <data key="v_RelativeAbundance">0.309288478317337</data>
+    </node>
+    <node id="n27">
+      <data key="v_name">OTU_28</data>
+      <data key="v_taxa">OTU_28</data>
+      <data key="v_Phylum">Ascomycota</data>
+      <data key="v_RelativeAbundance">0.178080230180561</data>
+    </node>
+    <node id="n28">
+      <data key="v_name">OTU_29</data>
+      <data key="v_taxa">OTU_29</data>
+      <data key="v_Phylum">Ascomycota</data>
+      <data key="v_RelativeAbundance">0.24193602099332</data>
+    </node>
+    <node id="n29">
+      <data key="v_name">OTU_30</data>
+      <data key="v_taxa">OTU_30</data>
+      <data key="v_Phylum">Ascomycota</data>
+      <data key="v_RelativeAbundance">0.210049752569217</data>
+    </node>
+    <node id="n30">
+      <data key="v_name">OTU_32</data>
+      <data key="v_taxa">OTU_32</data>
+      <data key="v_Phylum">Ciliophora</data>
+      <data key="v_RelativeAbundance">0.221705307606748</data>
+    </node>
+    <node id="n31">
+      <data key="v_name">OTU_33</data>
+      <data key="v_taxa">OTU_33</data>
+      <data key="v_Phylum">Ascomycota</data>
+      <data key="v_RelativeAbundance">0.142614041280646</data>
+    </node>
+    <node id="n32">
+      <data key="v_name">OTU_34</data>
+      <data key="v_taxa">OTU_34</data>
+      <data key="v_Phylum">Ascomycota</data>
+      <data key="v_RelativeAbundance">0.188237213856124</data>
+    </node>
+    <node id="n33">
+      <data key="v_name">OTU_35</data>
+      <data key="v_taxa">OTU_35</data>
+      <data key="v_Phylum">Basidiomycota</data>
+      <data key="v_RelativeAbundance">0.163760548277309</data>
+    </node>
+    <node id="n34">
+      <data key="v_name">OTU_36</data>
+      <data key="v_taxa">OTU_36</data>
+      <data key="v_Phylum">Phragmoplastophyta</data>
+      <data key="v_RelativeAbundance">0.158682056439528</data>
+    </node>
+    <node id="n35">
+      <data key="v_name">OTU_37</data>
+      <data key="v_taxa">OTU_37</data>
+      <data key="v_Phylum">Ascomycota</data>
+      <data key="v_RelativeAbundance">0.170087849583397</data>
+    </node>
+    <node id="n36">
+      <data key="v_name">OTU_38</data>
+      <data key="v_taxa">OTU_38</data>
+      <data key="v_Phylum">Ascomycota</data>
+      <data key="v_RelativeAbundance">0.147775787082981</data>
+    </node>
+    <node id="n37">
+      <data key="v_name">OTU_39</data>
+      <data key="v_taxa">OTU_39</data>
+      <data key="v_Phylum">Ascomycota</data>
+      <data key="v_RelativeAbundance">0.138201581159295</data>
+    </node>
+    <node id="n38">
+      <data key="v_name">OTU_40</data>
+      <data key="v_taxa">OTU_40</data>
+      <data key="v_Phylum">Ascomycota</data>
+      <data key="v_RelativeAbundance">0.161179675376141</data>
+    </node>
+    <node id="n39">
+      <data key="v_name">OTU_41</data>
+      <data key="v_taxa">OTU_41</data>
+      <data key="v_Phylum">Ascomycota</data>
+      <data key="v_RelativeAbundance">0.156850469219344</data>
+    </node>
+    <node id="n40">
+      <data key="v_name">OTU_42</data>
+      <data key="v_taxa">OTU_42</data>
+      <data key="v_Phylum">Chlorophyceae</data>
+      <data key="v_RelativeAbundance">0.136869517726434</data>
+    </node>
+    <node id="n41">
+      <data key="v_name">OTU_43</data>
+      <data key="v_taxa">OTU_43</data>
+      <data key="v_Phylum">Ascomycota</data>
+      <data key="v_RelativeAbundance">0.124214915114258</data>
+    </node>
+    <node id="n42">
+      <data key="v_name">OTU_44</data>
+      <data key="v_taxa">OTU_44</data>
+      <data key="v_Phylum">Ascomycota</data>
+      <data key="v_RelativeAbundance">0.150439913948702</data>
+    </node>
+    <node id="n43">
+      <data key="v_name">OTU_45</data>
+      <data key="v_taxa">OTU_45</data>
+      <data key="v_Phylum">Basidiomycota</data>
+      <data key="v_RelativeAbundance">0.172252452661796</data>
+    </node>
+    <node id="n44">
+      <data key="v_name">OTU_46</data>
+      <data key="v_taxa">OTU_46</data>
+      <data key="v_Phylum">Ascomycota</data>
+      <data key="v_RelativeAbundance">0.1295431688457</data>
+    </node>
+    <node id="n45">
+      <data key="v_name">OTU_47</data>
+      <data key="v_taxa">OTU_47</data>
+      <data key="v_Phylum">Ascomycota</data>
+      <data key="v_RelativeAbundance">0.0924119006547092</data>
+    </node>
+    <node id="n46">
+      <data key="v_name">OTU_48</data>
+      <data key="v_taxa">OTU_48</data>
+      <data key="v_Phylum">Trebouxiophyceae</data>
+      <data key="v_RelativeAbundance">0.121051264461214</data>
+    </node>
+    <node id="n47">
+      <data key="v_name">OTU_49</data>
+      <data key="v_taxa">OTU_49</data>
+      <data key="v_Phylum">Ascomycota</data>
+      <data key="v_RelativeAbundance">0.153520310637193</data>
+    </node>
+    <node id="n48">
+      <data key="v_name">OTU_50</data>
+      <data key="v_taxa">OTU_50</data>
+      <data key="v_Phylum">Basidiomycota</data>
+      <data key="v_RelativeAbundance">0.142031263528769</data>
+    </node>
+    <node id="n49">
+      <data key="v_name">OTU_51</data>
+      <data key="v_taxa">OTU_51</data>
+      <data key="v_Phylum">Ascomycota</data>
+      <data key="v_RelativeAbundance">0.134205390860713</data>
+    </node>
+    <node id="n50">
+      <data key="v_name">OTU_52</data>
+      <data key="v_taxa">OTU_52</data>
+      <data key="v_Phylum">Chlorophyceae</data>
+      <data key="v_RelativeAbundance">0.173251500236441</data>
+    </node>
+    <node id="n51">
+      <data key="v_name">OTU_53</data>
+      <data key="v_taxa">OTU_53</data>
+      <data key="v_Phylum">Ciliophora</data>
+      <data key="v_RelativeAbundance">0.135370946364466</data>
+    </node>
+    <node id="n52">
+      <data key="v_name">OTU_54</data>
+      <data key="v_taxa">OTU_54</data>
+      <data key="v_Phylum">Trebouxiophyceae</data>
+      <data key="v_RelativeAbundance">0.096491344917845</data>
+    </node>
+    <node id="n53">
+      <data key="v_name">OTU_55</data>
+      <data key="v_taxa">OTU_55</data>
+      <data key="v_Phylum">Ascomycota</data>
+      <data key="v_RelativeAbundance">0.181410388762713</data>
+    </node>
+    <node id="n54">
+      <data key="v_name">OTU_56</data>
+      <data key="v_taxa">OTU_56</data>
+      <data key="v_Phylum">Ascomycota</data>
+      <data key="v_RelativeAbundance">0.0909965832572947</data>
+    </node>
+    <node id="n55">
+      <data key="v_name">OTU_57</data>
+      <data key="v_taxa">OTU_57</data>
+      <data key="v_Phylum">Ascomycota</data>
+      <data key="v_RelativeAbundance">0.112309598183065</data>
+    </node>
+    <node id="n56">
+      <data key="v_name">OTU_58</data>
+      <data key="v_taxa">OTU_58</data>
+      <data key="v_Phylum">Ascomycota</data>
+      <data key="v_RelativeAbundance">0.121467534283983</data>
+    </node>
+    <node id="n57">
+      <data key="v_name">OTU_59</data>
+      <data key="v_taxa">OTU_59</data>
+      <data key="v_Phylum">Ascomycota</data>
+      <data key="v_RelativeAbundance">0.0804233297589631</data>
+    </node>
+    <node id="n58">
+      <data key="v_name">OTU_60</data>
+      <data key="v_taxa">OTU_60</data>
+      <data key="v_Phylum">Ascomycota</data>
+      <data key="v_RelativeAbundance">0.0937439640875699</data>
+    </node>
+    <node id="n59">
+      <data key="v_name">OTU_62</data>
+      <data key="v_taxa">OTU_62</data>
+      <data key="v_Phylum">Ascomycota</data>
+      <data key="v_RelativeAbundance">0.0909133292927409</data>
+    </node>
+    <node id="n60">
+      <data key="v_name">OTU_63</data>
+      <data key="v_taxa">OTU_63</data>
+      <data key="v_Phylum">Ascomycota</data>
+      <data key="v_RelativeAbundance">0.0945765037331078</data>
+    </node>
+    <node id="n61">
+      <data key="v_name">OTU_64</data>
+      <data key="v_taxa">OTU_64</data>
+      <data key="v_Phylum">Ascomycota</data>
+      <data key="v_RelativeAbundance">0.0993219797126739</data>
+    </node>
+    <node id="n62">
+      <data key="v_name">OTU_65</data>
+      <data key="v_taxa">OTU_65</data>
+      <data key="v_Phylum">Ascomycota</data>
+      <data key="v_RelativeAbundance">0.0705993619416157</data>
+    </node>
+    <node id="n63">
+      <data key="v_name">OTU_67</data>
+      <data key="v_taxa">OTU_67</data>
+      <data key="v_Phylum">Ascomycota</data>
+      <data key="v_RelativeAbundance">0.0754280918857356</data>
+    </node>
+    <node id="n64">
+      <data key="v_name">OTU_68</data>
+      <data key="v_taxa">OTU_68</data>
+      <data key="v_Phylum">Ascomycota</data>
+      <data key="v_RelativeAbundance">0.106232058770639</data>
+    </node>
+    <node id="n65">
+      <data key="v_name">OTU_69</data>
+      <data key="v_taxa">OTU_69</data>
+      <data key="v_Phylum">Ascomycota</data>
+      <data key="v_RelativeAbundance">0.0874999167460355</data>
+    </node>
+    <node id="n66">
+      <data key="v_name">OTU_70</data>
+      <data key="v_taxa">OTU_70</data>
+      <data key="v_Phylum">Ascomycota</data>
+      <data key="v_RelativeAbundance">0.141448485776893</data>
+    </node>
+    <node id="n67">
+      <data key="v_name">OTU_71</data>
+      <data key="v_taxa">OTU_71</data>
+      <data key="v_Phylum">Basidiomycota</data>
+      <data key="v_RelativeAbundance">0.0686012667923246</data>
+    </node>
+    <node id="n68">
+      <data key="v_name">OTU_72</data>
+      <data key="v_taxa">OTU_72</data>
+      <data key="v_Phylum">Ciliophora</data>
+      <data key="v_RelativeAbundance">0.0770099172122577</data>
+    </node>
+    <node id="n69">
+      <data key="v_name">OTU_73</data>
+      <data key="v_taxa">OTU_73</data>
+      <data key="v_Phylum">Ascomycota</data>
+      <data key="v_RelativeAbundance">0.0630232511672206</data>
+    </node>
+    <node id="n70">
+      <data key="v_name">OTU_74</data>
+      <data key="v_taxa">OTU_74</data>
+      <data key="v_Phylum">Ascomycota</data>
+      <data key="v_RelativeAbundance">0.0625237273798978</data>
+    </node>
+    <node id="n71">
+      <data key="v_name">OTU_77</data>
+      <data key="v_taxa">OTU_77</data>
+      <data key="v_Phylum">Ascomycota</data>
+      <data key="v_RelativeAbundance">0.088082694497912</data>
+    </node>
+    <node id="n72">
+      <data key="v_name">OTU_78</data>
+      <data key="v_taxa">OTU_78</data>
+      <data key="v_Phylum">Ascomycota</data>
+      <data key="v_RelativeAbundance">0.0663534097493723</data>
+    </node>
+    <node id="n73">
+      <data key="v_name">OTU_79</data>
+      <data key="v_taxa">OTU_79</data>
+      <data key="v_Phylum">Ascomycota</data>
+      <data key="v_RelativeAbundance">0.0486203152994146</data>
+    </node>
+    <node id="n74">
+      <data key="v_name">OTU_80</data>
+      <data key="v_taxa">OTU_80</data>
+      <data key="v_Phylum">Ascomycota</data>
+      <data key="v_RelativeAbundance">0.060858648088822</data>
+    </node>
+    <node id="n75">
+      <data key="v_name">OTU_82</data>
+      <data key="v_taxa">OTU_82</data>
+      <data key="v_Phylum">Ascomycota</data>
+      <data key="v_RelativeAbundance">0.058444283116762</data>
+    </node>
+    <node id="n76">
+      <data key="v_name">OTU_83</data>
+      <data key="v_taxa">OTU_83</data>
+      <data key="v_Phylum">Ascomycota</data>
+      <data key="v_RelativeAbundance">0.0690175366150936</data>
+    </node>
+    <node id="n77">
+      <data key="v_name">OTU_84</data>
+      <data key="v_taxa">OTU_84</data>
+      <data key="v_Phylum">Ascomycota</data>
+      <data key="v_RelativeAbundance">0.0724309491617991</data>
+    </node>
+    <node id="n78">
+      <data key="v_name">OTU_85</data>
+      <data key="v_taxa">OTU_85</data>
+      <data key="v_Phylum">Ascomycota</data>
+      <data key="v_RelativeAbundance">0.0551973784991641</data>
+    </node>
+    <node id="n79">
+      <data key="v_name">OTU_86</data>
+      <data key="v_taxa">OTU_86</data>
+      <data key="v_Phylum">Basidiomycota</data>
+      <data key="v_RelativeAbundance">0.0995717416063353</data>
+    </node>
+    <node id="n80">
+      <data key="v_name">OTU_87</data>
+      <data key="v_taxa">OTU_87</data>
+      <data key="v_Phylum">Ascomycota</data>
+      <data key="v_RelativeAbundance">0.0625237273798978</data>
+    </node>
+    <node id="n81">
+      <data key="v_name">OTU_88</data>
+      <data key="v_taxa">OTU_88</data>
+      <data key="v_Phylum">Basidiomycota</data>
+      <data key="v_RelativeAbundance">0.0551973784991641</data>
+    </node>
+    <node id="n82">
+      <data key="v_name">OTU_89</data>
+      <data key="v_taxa">OTU_89</data>
+      <data key="v_Phylum">Ciliophora</data>
+      <data key="v_RelativeAbundance">0.0724309491617991</data>
+    </node>
+    <node id="n83">
+      <data key="v_name">OTU_90</data>
+      <data key="v_taxa">OTU_90</data>
+      <data key="v_Phylum">Ascomycota</data>
+      <data key="v_RelativeAbundance">0.0475380137602153</data>
+    </node>
+    <node id="n84">
+      <data key="v_name">OTU_91</data>
+      <data key="v_taxa">OTU_91</data>
+      <data key="v_Phylum">Trebouxiophyceae</data>
+      <data key="v_RelativeAbundance">0.05444809281818</data>
+    </node>
+    <node id="n85">
+      <data key="v_name">OTU_93</data>
+      <data key="v_taxa">OTU_93</data>
+      <data key="v_Phylum">Ascomycota</data>
+      <data key="v_RelativeAbundance">0.0738462665592135</data>
+    </node>
+    <node id="n86">
+      <data key="v_name">OTU_95</data>
+      <data key="v_taxa">OTU_95</data>
+      <data key="v_Phylum">Ascomycota</data>
+      <data key="v_RelativeAbundance">0.0489533311576297</data>
+    </node>
+    <node id="n87">
+      <data key="v_name">OTU_97</data>
+      <data key="v_taxa">OTU_97</data>
+      <data key="v_Phylum">Basidiomycota</data>
+      <data key="v_RelativeAbundance">0.0447073789653863</data>
+    </node>
+    <node id="n88">
+      <data key="v_name">OTU_98</data>
+      <data key="v_taxa">OTU_98</data>
+      <data key="v_Phylum">Ascomycota</data>
+      <data key="v_RelativeAbundance">0.060442378266053</data>
+    </node>
+    <node id="n89">
+      <data key="v_name">OTU_99</data>
+      <data key="v_taxa">OTU_99</data>
+      <data key="v_Phylum">Basidiomycota</data>
+      <data key="v_RelativeAbundance">0.0547811086763952</data>
+    </node>
+    <node id="n90">
+      <data key="v_name">OTU_101</data>
+      <data key="v_taxa">OTU_101</data>
+      <data key="v_Phylum">Ascomycota</data>
+      <data key="v_RelativeAbundance">0.0434585694970795</data>
+    </node>
+    <node id="n91">
+      <data key="v_name">OTU_102</data>
+      <data key="v_taxa">OTU_102</data>
+      <data key="v_Phylum">Basidiomycota</data>
+      <data key="v_RelativeAbundance">0.0532825373144269</data>
+    </node>
+    <node id="n92">
+      <data key="v_name">OTU_103</data>
+      <data key="v_taxa">OTU_103</data>
+      <data key="v_Phylum">Ascomycota</data>
+      <data key="v_RelativeAbundance">0.0437083313907408</data>
+    </node>
+    <node id="n93">
+      <data key="v_name">OTU_105</data>
+      <data key="v_taxa">OTU_105</data>
+      <data key="v_Phylum">Basidiomycota</data>
+      <data key="v_RelativeAbundance">0.0487868232285221</data>
+    </node>
+    <node id="n94">
+      <data key="v_name">OTU_106</data>
+      <data key="v_taxa">OTU_106</data>
+      <data key="v_Phylum">Cercozoa</data>
+      <data key="v_RelativeAbundance">0.0865008691713899</data>
+    </node>
+    <node id="n95">
+      <data key="v_name">OTU_110</data>
+      <data key="v_taxa">OTU_110</data>
+      <data key="v_Phylum">Ascomycota</data>
+      <data key="v_RelativeAbundance">0.0555303943573793</data>
+    </node>
+    <node id="n96">
+      <data key="v_name">OTU_111</data>
+      <data key="v_taxa">OTU_111</data>
+      <data key="v_Phylum">Ascomycota</data>
+      <data key="v_RelativeAbundance">0.0452069027527091</data>
+    </node>
+    <node id="n97">
+      <data key="v_name">OTU_112</data>
+      <data key="v_taxa">OTU_112</data>
+      <data key="v_Phylum">Cercozoa</data>
+      <data key="v_RelativeAbundance">0.0676022192176791</data>
+    </node>
+    <node id="n98">
+      <data key="v_name">OTU_113</data>
+      <data key="v_taxa">OTU_113</data>
+      <data key="v_Phylum">Ascomycota</data>
+      <data key="v_RelativeAbundance">0.0450403948236015</data>
+    </node>
+    <node id="n99">
+      <data key="v_name">OTU_115</data>
+      <data key="v_taxa">OTU_115</data>
+      <data key="v_Phylum">Ascomycota</data>
+      <data key="v_RelativeAbundance">0.0462059503273546</data>
+    </node>
+    <node id="n100">
+      <data key="v_name">OTU_118</data>
+      <data key="v_taxa">OTU_118</data>
+      <data key="v_Phylum">Ascomycota</data>
+      <data key="v_RelativeAbundance">0.0600261084432841</data>
+    </node>
+    <node id="n101">
+      <data key="v_name">OTU_119</data>
+      <data key="v_taxa">OTU_119</data>
+      <data key="v_Phylum">Cercozoa</data>
+      <data key="v_RelativeAbundance">0.0606921401597144</data>
+    </node>
+    <node id="n102">
+      <data key="v_name">OTU_120</data>
+      <data key="v_taxa">OTU_120</data>
+      <data key="v_Phylum">Ascomycota</data>
+      <data key="v_RelativeAbundance">0.0621907115216827</data>
+    </node>
+    <node id="n103">
+      <data key="v_name">OTU_121</data>
+      <data key="v_taxa">OTU_121</data>
+      <data key="v_Phylum">Cercozoa</data>
+      <data key="v_RelativeAbundance">0.0606088861951606</data>
+    </node>
+    <node id="n104">
+      <data key="v_name">OTU_126</data>
+      <data key="v_taxa">OTU_126</data>
+      <data key="v_Phylum">Cercozoa</data>
+      <data key="v_RelativeAbundance">0.0581112672585469</data>
+    </node>
+    <node id="n105">
+      <data key="v_name">OTU_128</data>
+      <data key="v_taxa">OTU_128</data>
+      <data key="v_Phylum">Basidiomycota</data>
+      <data key="v_RelativeAbundance">0.0419599981351112</data>
+    </node>
+    <node id="n106">
+      <data key="v_name">OTU_130</data>
+      <data key="v_taxa">OTU_130</data>
+      <data key="v_Phylum">Chlorophyceae</data>
+      <data key="v_RelativeAbundance">0.0448738868944939</data>
+    </node>
+    <node id="n107">
+      <data key="v_name">OTU_131</data>
+      <data key="v_taxa">OTU_131</data>
+      <data key="v_Phylum">Ciliophora</data>
+      <data key="v_RelativeAbundance">0.0458729344691394</data>
+    </node>
+    <node id="n108">
+      <data key="v_name">OTU_134</data>
+      <data key="v_taxa">OTU_134</data>
+      <data key="v_Phylum">Cercozoa</data>
+      <data key="v_RelativeAbundance">0.0507016644132594</data>
+    </node>
+    <node id="n109">
+      <data key="v_name">OTU_141</data>
+      <data key="v_taxa">OTU_141</data>
+      <data key="v_Phylum">Cercozoa</data>
+      <data key="v_RelativeAbundance">0.0449571408590477</data>
+    </node>
+    <edge source="n0" target="n2">
+      <data key="e_weight">0.277326300563685</data>
+      <data key="e_label">-</data>
+    </edge>
+    <edge source="n1" target="n11">
+      <data key="e_weight">0.00666526763016595</data>
+      <data key="e_label">+</data>
+    </edge>
+    <edge source="n1" target="n50">
+      <data key="e_weight">0.0432371947226665</data>
+      <data key="e_label">-</data>
+    </edge>
+    <edge source="n3" target="n12">
+      <data key="e_weight">0.00727020701865239</data>
+      <data key="e_label">-</data>
+    </edge>
+    <edge source="n3" target="n21">
+      <data key="e_weight">0.021554771651261</data>
+      <data key="e_label">-</data>
+    </edge>
+    <edge source="n3" target="n40">
+      <data key="e_weight">0.0066581297375104</data>
+      <data key="e_label">+</data>
+    </edge>
+    <edge source="n3" target="n76">
+      <data key="e_weight">0.00218040316125034</data>
+      <data key="e_label">-</data>
+    </edge>
+    <edge source="n4" target="n12">
+      <data key="e_weight">0.00154250131165473</data>
+      <data key="e_label">+</data>
+    </edge>
+    <edge source="n4" target="n33">
+      <data key="e_weight">0.00656599249297823</data>
+      <data key="e_label">+</data>
+    </edge>
+    <edge source="n4" target="n81">
+      <data key="e_weight">0.0621396220019707</data>
+      <data key="e_label">-</data>
+    </edge>
+    <edge source="n5" target="n79">
+      <data key="e_weight">0.0031927463351874</data>
+      <data key="e_label">+</data>
+    </edge>
+    <edge source="n6" target="n44">
+      <data key="e_weight">0.0144342677478286</data>
+      <data key="e_label">+</data>
+    </edge>
+    <edge source="n8" target="n23">
+      <data key="e_weight">0.0174695822475054</data>
+      <data key="e_label">-</data>
+    </edge>
+    <edge source="n8" target="n60">
+      <data key="e_weight">0.108787418847601</data>
+      <data key="e_label">+</data>
+    </edge>
+    <edge source="n9" target="n13">
+      <data key="e_weight">0.0542275354383314</data>
+      <data key="e_label">-</data>
+    </edge>
+    <edge source="n10" target="n44">
+      <data key="e_weight">0.00305040415304819</data>
+      <data key="e_label">-</data>
+    </edge>
+    <edge source="n11" target="n69">
+      <data key="e_weight">0.0995991523808052</data>
+      <data key="e_label">+</data>
+    </edge>
+    <edge source="n13" target="n38">
+      <data key="e_weight">0.0310221685917781</data>
+      <data key="e_label">-</data>
+    </edge>
+    <edge source="n18" target="n24">
+      <data key="e_weight">0.172401699591929</data>
+      <data key="e_label">+</data>
+    </edge>
+    <edge source="n19" target="n88">
+      <data key="e_weight">0.0149137530595581</data>
+      <data key="e_label">+</data>
+    </edge>
+    <edge source="n20" target="n50">
+      <data key="e_weight">0.00620757466578731</data>
+      <data key="e_label">-</data>
+    </edge>
+    <edge source="n23" target="n44">
+      <data key="e_weight">0.004230187153761</data>
+      <data key="e_label">-</data>
+    </edge>
+    <edge source="n28" target="n65">
+      <data key="e_weight">0.00791886181425183</data>
+      <data key="e_label">+</data>
+    </edge>
+    <edge source="n38" target="n90">
+      <data key="e_weight">0.11429009075461</data>
+      <data key="e_label">-</data>
+    </edge>
+    <edge source="n39" target="n57">
+      <data key="e_weight">0.0557627981673611</data>
+      <data key="e_label">+</data>
+    </edge>
+    <edge source="n39" target="n80">
+      <data key="e_weight">0.154106192681417</data>
+      <data key="e_label">+</data>
+    </edge>
+    <edge source="n40" target="n76">
+      <data key="e_weight">0.0181444313905586</data>
+      <data key="e_label">-</data>
+    </edge>
+    <edge source="n43" target="n83">
+      <data key="e_weight">0.0339079692364671</data>
+      <data key="e_label">-</data>
+    </edge>
+    <edge source="n53" target="n66">
+      <data key="e_weight">0.0420294579742446</data>
+      <data key="e_label">+</data>
+    </edge>
+    <edge source="n53" target="n79">
+      <data key="e_weight">0.299864068088425</data>
+      <data key="e_label">+</data>
+    </edge>
+    <edge source="n53" target="n103">
+      <data key="e_weight">0.0600819893220512</data>
+      <data key="e_label">+</data>
+    </edge>
+    <edge source="n57" target="n75">
+      <data key="e_weight">0.00501706241270583</data>
+      <data key="e_label">-</data>
+    </edge>
+    <edge source="n64" target="n66">
+      <data key="e_weight">0.0135942459942561</data>
+      <data key="e_label">+</data>
+    </edge>
+    <edge source="n76" target="n86">
+      <data key="e_weight">0.141805665936976</data>
+      <data key="e_label">+</data>
+    </edge>
+    <edge source="n79" target="n84">
+      <data key="e_weight">0.0667545734812179</data>
+      <data key="e_label">-</data>
+    </edge>
+  </graph>
+</graphml>
